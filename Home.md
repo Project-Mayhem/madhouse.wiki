@@ -15,7 +15,25 @@ http://www.raywenderlich.com/61078/write-simple-node-jsmongodb-web-service-ios-a
 
 ## Dependencies
 
-# Install vagrant
+## Install vagrant
 
-# Install the vagrant-salt plugin
+## Install the vagrant-salt plugin
 vagrant plugin install vagrant-salt
+
+## Config DNS (for Precise64 - ubuntu box)
+### go interactive
+%vagrant ssh
+### edit the interfaces file 
+%sudo /etc/network/interfaces
+(add the following)
+
+dns-nameservers <your host dns server>
+ - find this out on the host - for instance, on centos, run nslookup google.com.  Note the IP Address of the DNS server used to supply the answer.
+
+### restart the interface
+%sudo ifdown eth1 && sudo ifup eth1
+
+### restart the VM
+%exit
+
+%vagrant reload --provision
