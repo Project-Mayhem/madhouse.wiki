@@ -1,0 +1,11 @@
+Welcome to the madhouse wiki!
+
+Started from Vagrant project:
+https://github.com/theasta/vagrant-nodejs-dev
+
+cloned this to ~/dev/vagrant/
+
+cloned this repo to ~/dev/project-mayhem/
+
+~/dev/vagrant/vagrant-nodejs-dev/Vagrantfile mod:
+config.vm.synced_folder "~/dev/project-mayhem/madhouse", "/srv/madhouse"
