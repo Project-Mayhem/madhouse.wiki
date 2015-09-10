@@ -13,6 +13,9 @@ config.vm.synced_folder "~/dev/project-mayhem/madhouse", "/srv/madhouse"
 Use for example app....
 http://www.raywenderlich.com/61078/write-simple-node-jsmongodb-web-service-ios-app
 
+Further reference...
+https://thinkster.io/mean-stack-tutorial/
+
 ## Dependencies
 
 ## Install vagrant
