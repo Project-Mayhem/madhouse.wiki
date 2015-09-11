@@ -1,8 +1,7 @@
-# Notes
-
-# Git Setup
+## Git Setup
 https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
 
+## Notes
 Started from Vagrant project:
 https://github.com/theasta/vagrant-nodejs-dev
 
